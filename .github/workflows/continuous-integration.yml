@@ -2,7 +2,7 @@ name: Continuous Integration
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       logLevel:
@@ -18,6 +18,10 @@ on:
 env:
   TZ: Asia/Jakarta
   EMOJI_CHEAT_SHEETS: "🤯,👻,😻,💕,🤍,💨,🦸,🧚,🧜‍♀️,🧞,💃,🦍,🐅,🦄,🐏,🦙,🦣,🦥,🦦,🐔,🐣,🕊️,🐉,🦕,🦖,🐳,🐬,🦭,🦋,🦠,🌻,🌼,🌱,🌿,🍀,🍃,🍻,🛫,🪂,🚀,🛸,🌟,⚡,🔥,✨,🎉,🧬"
+
+concurrency:
+  group: continuous-integration
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -72,6 +76,8 @@ jobs:
     needs: [prepare]
     permissions:
       contents: write
+    outputs:
+      changes: ${{ steps.check-storage.outputs.changes }}
 
     steps:
       - name: Checkout main branch
@@ -104,13 +110,16 @@ jobs:
           go run ./cmd/main.go
 
       - name: Check for changes
+        id: check-storage
         run: |
           if [ "$(git status --porcelain storage)" ]; then
             echo "Changes detected"
             echo "CHANGES_EXIST=true" >> $GITHUB_ENV
+            echo "changes=true" >> "$GITHUB_OUTPUT"
           else
             echo "No changes to commit"
             echo "CHANGES_EXIST=false" >> $GITHUB_ENV
+            echo "changes=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Commit files
@@ -131,6 +140,7 @@ jobs:
     name: Release
     runs-on: ubuntu-latest
     needs: [prepare, update]
+    if: needs.update.outputs.changes == 'true'
     permissions:
       contents: write
 
