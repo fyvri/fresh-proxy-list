@@ -37,22 +37,22 @@
 [![Discussions][discussions::shield]][discussions::url]
 [![Issues][issues::shield]][issues::url]
 
-An automatically ⏰ updated list of free `HTTP`, `HTTPS`, `SOCKS4`, and `SOCKS5` proxies, available in multiple formats including `TXT`, `CSV`, `JSON`, `XML`, and `YAML`. The list is refreshed ⚡ **hourly** to provide the most accurate 🎯 and up-to-date information. The current data snapshot was 🚀 last updated on `Sunday, December 27, 2026 at 21:06:00 (GMT+07:00)`, ensuring that users have access to the latest and most reliable proxies 🍃 available.
+An automatically ⏰ updated list of free `HTTP`, `HTTPS`, `SOCKS4`, and `SOCKS5` proxies, available in multiple formats including `TXT`, `CSV`, `JSON`, `XML`, and `YAML`. The list is refreshed ⚡ **hourly** to provide the most accurate 🎯 and up-to-date information. The current data snapshot was 🚀 last updated on `Sunday, December 27, 2026 at 22:05:17 (GMT+07:00)`, ensuring that users have access to the latest and most reliable proxies 🍃 available.
 
 <picture>
-  <img alt="HTTP" src="https://img.shields.io/badge/HTTP-338163-4b9081?style=social&logo=adminer" />
+  <img alt="HTTP" src="https://img.shields.io/badge/HTTP-338159-4b9081?style=social&logo=adminer" />
 </picture>
 &nbsp;
 <picture>
-  <img alt="HTTPS" src="https://img.shields.io/badge/HTTPS-29411-4b9081?style=social&logo=adminer" />
+  <img alt="HTTPS" src="https://img.shields.io/badge/HTTPS-29242-4b9081?style=social&logo=adminer" />
 </picture>
 &nbsp;
 <picture>
-  <img alt="SOCKS4" src="https://img.shields.io/badge/SOCKS4-161364-4b9081?style=social&logo=adminer" />
+  <img alt="SOCKS4" src="https://img.shields.io/badge/SOCKS4-161363-4b9081?style=social&logo=adminer" />
 </picture>
 &nbsp;
 <picture>
-  <img alt="SOCKS5" src="https://img.shields.io/badge/SOCKS5-192228-4b9081?style=social&logo=adminer" />
+  <img alt="SOCKS5" src="https://img.shields.io/badge/SOCKS5-192217-4b9081?style=social&logo=adminer" />
 </picture>
 
 </div>
@@ -95,64 +95,64 @@ Duplicated proxies are removed — the only exception is if an IP has a differen
 HTTP
 
 ```txt
-119.52.247.118:5678
-65.49.2.84:64476
-65.49.2.84:32067
-193.233.217.102:8085
-56.228.13.15:29562
-72.52.87.198:38456
-65.49.68.84:19522
-184.174.43.80:6620
-65.49.2.84:40667
-65.49.2.84:38200
+41.142.103.250:20202
+183.172.251.174:5678
+161.123.5.79:5128
+65.49.68.84:28393
+185.49.97.21:8080
+8.222.222.64:80
+89.38.99.28:14960
+185.148.107.130:80
+65.49.68.84:63466
+31.129.253.3:40223
 
 ```
 
 HTTPS
 
 ```txt
-138.59.11.65:999
-157.180.121.252:11189
-190.82.105.123:43949
-190.43.92.130:999
-64.62.219.84:45497
-8.213.137.155:91
-72.52.87.198:47910
-65.49.14.178:30880
-72.52.87.198:48800
-72.52.87.198:13041
+193.233.199.21:1080
+65.49.14.154:34369
+103.125.190.213:5647
+95.217.167.252:11111
+103.177.199.61:1111
+15.223.187.219:12199
+65.49.14.178:53612
+64.62.219.84:18365
+72.52.87.198:39843
+65.49.14.178:62636
 
 ```
 
 SOCKS4
 
 ```txt
-85.208.118.204:3128
-190.97.226.59:999
-116.80.47.60:3172
-104.18.16.85:80
-103.160.205.244:8080
-113.11.39.110:4153
-106.13.58.110:8888
-65.108.232.45:24940
-38.46.233.25:3127
-103.154.178.23:3125
+115.74.156.35:1080
+64.49.39.43:8085
+104.16.2.11:80
+142.147.242.215:6194
+104.26.14.219:80
+121.43.109.88:8047
+134.35.13.12:1080
+103.106.241.153:1080
+188.166.178.163:3129
+104.17.210.131:80
 
 ```
 
 SOCKS5
 
 ```txt
-45.123.143.18:8080
-185.221.160.173:80
-182.253.109.168:8080
-104.21.31.48:80
-82.67.23.158:80
-141.101.121.89:80
-104.21.21.208:80
-104.24.178.116:80
-157.66.51.201:8080
-104.222.242.132:20127
+67.43.236.5:8080
+148.77.34.200:54321
+103.70.145.54:5678
+50.168.163.179:80
+95.140.124.161:1080
+192.210.191.126:6112
+45.12.31.106:80
+45.56.175.167:5841
+43.156.199.142:80
+104.16.108.226:80
 
 ```
 
