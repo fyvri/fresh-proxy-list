@@ -37,14 +37,14 @@
 [![Discussions][discussions::shield]][discussions::url]
 [![Issues][issues::shield]][issues::url]
 
-An automatically ⏰ updated list of free `HTTP`, `HTTPS`, `SOCKS4`, and `SOCKS5` proxies, available in multiple formats including `TXT`, `CSV`, `JSON`, `XML`, and `YAML`. The list is refreshed ⚡ **hourly** to provide the most accurate 🎯 and up-to-date information. The current data snapshot was 🚀 last updated on `Monday, December 28, 2026 at 10:23:36 (GMT+07:00)`, ensuring that users have access to the latest and most reliable proxies 🍃 available.
+An automatically ⏰ updated list of free `HTTP`, `HTTPS`, `SOCKS4`, and `SOCKS5` proxies, available in multiple formats including `TXT`, `CSV`, `JSON`, `XML`, and `YAML`. The list is refreshed ⚡ **hourly** to provide the most accurate 🎯 and up-to-date information. The current data snapshot was 🚀 last updated on `Monday, December 28, 2026 at 11:09:16 (GMT+07:00)`, ensuring that users have access to the latest and most reliable proxies 🍃 available.
 
 <picture>
-  <img alt="HTTP" src="https://img.shields.io/badge/HTTP-341936-4b9081?style=social&logo=adminer" />
+  <img alt="HTTP" src="https://img.shields.io/badge/HTTP-341940-4b9081?style=social&logo=adminer" />
 </picture>
 &nbsp;
 <picture>
-  <img alt="HTTPS" src="https://img.shields.io/badge/HTTPS-32736-4b9081?style=social&logo=adminer" />
+  <img alt="HTTPS" src="https://img.shields.io/badge/HTTPS-32665-4b9081?style=social&logo=adminer" />
 </picture>
 &nbsp;
 <picture>
@@ -52,7 +52,7 @@ An automatically ⏰ updated list of free `HTTP`, `HTTPS`, `SOCKS4`, and `SOCKS5
 </picture>
 &nbsp;
 <picture>
-  <img alt="SOCKS5" src="https://img.shields.io/badge/SOCKS5-193088-4b9081?style=social&logo=adminer" />
+  <img alt="SOCKS5" src="https://img.shields.io/badge/SOCKS5-193087-4b9081?style=social&logo=adminer" />
 </picture>
 
 </div>
@@ -95,64 +95,64 @@ Duplicated proxies are removed — the only exception is if an IP has a differen
 HTTP
 
 ```txt
-178.33.42.161:51836
-67.205.12.28:62481
-39.102.208.236:8081
-134.119.214.69:16435
-144.91.113.229:20064
-216.205.52.101:80
-34.94.137.131:80
-64.62.219.84:59661
-141.101.113.98:80
-104.16.195.64:80
+24.161.131.67:9090
+67.43.228.250:16133
+65.49.2.84:26592
+45.67.215.2:80
+192.121.102.206:8118
+47.79.95.136:1122
+5.78.82.23:8080
+72.10.164.178:15509
+72.10.160.91:27443
+35.78.252.142:224
 
 ```
 
 HTTPS
 
 ```txt
-64.225.8.179:10000
-65.49.14.178:36852
-5.161.50.82:8118
-149.129.255.179:119
-157.180.121.252:10010
-72.52.87.198:55151
-5.61.62.24:8118
-65.49.14.178:27097
-195.146.134.204:443
-72.52.87.198:14631
+157.175.84.251:1080
+144.48.162.97:8080
+186.73.227.202:999
+65.49.14.178:62124
+72.52.87.198:46048
+90.161.186.147:3129
+72.52.87.198:51572
+104.129.194.43:10336
+64.62.219.84:32336
+103.165.234.46:8080
 
 ```
 
 SOCKS4
 
 ```txt
-64.62.219.84:28881
-172.64.150.29:80
-37.78.15.102:7788
-216.205.52.173:80
-93.180.133.8:54842
-205.178.186.77:8443
-151.233.50.238:1080
-221.218.174.120:10818
-86.28.76.169:4145
-198.41.205.236:80
+157.15.41.198:8082
+103.146.170.65:5678
+173.208.186.10:17024
+62.112.10.88:11250
+140.235.2.55:8085
+187.207.214.195:3129
+45.41.171.127:6163
+45.132.185.84:8085
+104.27.127.148:80
+104.143.224.248:6109
 
 ```
 
 SOCKS5
 
 ```txt
-92.247.127.249:4153
-185.148.105.22:80
-103.153.63.146:8080
-45.194.53.24:80
-134.209.29.12:3128
-27.54.71.231:8080
-27.68.169.197:1080
-184.168.47.128:80
-62.220.112.32:1080
-65.49.2.84:20451
+104.17.146.241:80
+45.189.117.199:999
+222.216.239.76:8118
+176.197.234.202:4153
+104.21.24.72:80
+45.74.31.41:4601
+125.69.28.11:10818
+212.183.88.78:80
+27.147.168.150:3128
+154.37.221.222:10818
 
 ```
 
